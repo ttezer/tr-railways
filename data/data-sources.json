@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:19:15.544Z",
+  "generated_at": "2026-12-15T19:19:27.704Z",
   "publication_status": "independent_personal_project",
   "sources": [
     {
@@ -58,9 +58,9 @@
       "id": "timetable",
       "status": "official_published",
       "calendar_strategy": "explicit_service_dates",
-      "source_count": 419,
-      "trip_count": 13971,
-      "stop_time_count": 252487,
+      "source_count": 418,
+      "trip_count": 13970,
+      "stop_time_count": 252482,
       "valid_from": "2026-08-31",
       "valid_until": "2026-12-29"
     },

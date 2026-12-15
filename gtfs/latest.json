@@ -2,7 +2,7 @@
   "filename": "tr_railways_20261215.zip",
   "latest_filename": "latest.zip",
   "download_url": "https://ttezer.github.io/tr-railways/gtfs/latest.zip",
-  "generated_at": "2026-12-15T18:19:10.150Z",
+  "generated_at": "2026-12-15T19:19:22.440Z",
   "generation_date": "20261215",
   "feed_start_date": "20261215",
   "feed_end_date": "20261229",
@@ -24,8 +24,8 @@
   "size_bytes": 2287404,
   "provenance": {
     "marker": "ray-atlasi-provenance-v1",
-    "source_commit": "a209d4840a5c0ccafd367440ba962ad2a5d1a77a",
-    "build_id": "ray-atlasi-a209d4840a5c-20261215181902",
-    "fingerprint": "sha256:604bdabc6dc320c98fa4e0ea8885a20a10362b9af4791650b7659ff525bfbb9a"
+    "source_commit": "d024dc6156a886aaede7629b71020b76d7b3f271",
+    "build_id": "ray-atlasi-d024dc6156a8-20261215191914",
+    "fingerprint": "sha256:7a59745965e7a93325a8d612e659b4d2b9071e71b20ba009332ea40f1234db76"
   }
 }
