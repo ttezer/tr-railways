@@ -2,9 +2,9 @@
   "marker": "ray-atlasi-provenance-v1",
   "project": "Ray Atlası",
   "repository": "https://github.com/ttezer/turkiye-railways",
-  "source_commit": "a683517cb3f8eff7e0c5818a5bae66d517bf3a49",
-  "build_id": "ray-atlasi-a683517cb3f8-20261221112558",
-  "fingerprint": "sha256:fd59eb96560a3688d4a9ce27a116bd884196d8d0087b75129ae2dcc0009f7ebc",
-  "generated_at": "2026-12-21T11:25:58.878Z",
+  "source_commit": "e4109e78fdcfeec8ef6041a996040ef2455fcb31",
+  "build_id": "ray-atlasi-e4109e78fdcf-20261221112941",
+  "fingerprint": "sha256:082c12b65e8f3753ee5c5261d84585fa945b275d5cb669a92d42c9c3fcac2d60",
+  "generated_at": "2026-12-21T11:29:41.548Z",
   "notice": "Bu çıktı Ray Atlası özgün yazılım ve yayın provenance işaretini taşır."
 }
