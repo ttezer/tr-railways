@@ -1,17 +1,17 @@
 {
-  "filename": "tr_railways_20261215.zip",
+  "filename": "tr_railways_20261221.zip",
   "latest_filename": "latest.zip",
   "download_url": "https://ttezer.github.io/tr-railways/gtfs/latest.zip",
-  "generated_at": "2026-12-15T19:19:22.440Z",
-  "generation_date": "20261215",
-  "feed_start_date": "20261215",
-  "feed_end_date": "20261229",
+  "generated_at": "2026-12-21T10:13:21.952Z",
+  "generation_date": "20261221",
+  "feed_start_date": "20261221",
+  "feed_end_date": "20270104",
   "available_days": 15,
   "routes": 49,
-  "stops": 546,
-  "trips": 1127,
-  "services": 15,
-  "stop_times": 26338,
+  "stops": 547,
+  "trips": 1128,
+  "services": 17,
+  "stop_times": 26347,
   "shapes": 152,
   "shape_points": 135144,
   "validation": "passed",
@@ -21,11 +21,11 @@
   "overall_score": 98.7,
   "license_status": "source_specific",
   "license_notice": "../DATA_LICENSE.txt",
-  "size_bytes": 2287404,
+  "size_bytes": 2287618,
   "provenance": {
     "marker": "ray-atlasi-provenance-v1",
-    "source_commit": "d024dc6156a886aaede7629b71020b76d7b3f271",
-    "build_id": "ray-atlasi-d024dc6156a8-20261215191914",
-    "fingerprint": "sha256:7a59745965e7a93325a8d612e659b4d2b9071e71b20ba009332ea40f1234db76"
+    "source_commit": "2c11991d3f2e7b628e81c2d286141e7e416cd082",
+    "build_id": "ray-atlasi-2c11991d3f2e-20261221101314",
+    "fingerprint": "sha256:2ccf9c61ed77bc15c0a400c06ec78b91c1c839727b042560d00f253b081c67c5"
   }
 }
