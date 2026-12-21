@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:15:23.085Z",
+  "generated_at": "2026-12-21T11:23:06.414Z",
   "publication_status": "independent_personal_project",
   "sources": [
     {
@@ -59,10 +59,10 @@
       "status": "official_published",
       "calendar_strategy": "explicit_service_dates",
       "source_count": 450,
-      "trip_count": 14731,
-      "stop_time_count": 266647,
+      "trip_count": 14783,
+      "stop_time_count": 267107,
       "valid_from": "2026-08-31",
-      "valid_until": "2027-01-11"
+      "valid_until": "2027-01-04"
     },
     {
       "id": "service-notices",
